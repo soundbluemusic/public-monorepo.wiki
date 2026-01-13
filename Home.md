@@ -62,3 +62,12 @@ Quick navigation to source code and live sites.
 |------|---------|
 | [data/](https://github.com/soundbluemusic/public-monorepo/tree/main/data) | Data files |
 | [tests/](https://github.com/soundbluemusic/public-monorepo/tree/main/tests) | E2E Tests |
+
+---
+
+## 🌐 Other Projects
+
+| Project | Description | Live Site |
+|---------|-------------|-----------|
+| **Tools** | Developer Tools | [tools.soundbluemusic.com](https://tools.soundbluemusic.com) |
+| **Dialogue** | Conversation App | [dialogue.soundbluemusic.com](https://dialogue.soundbluemusic.com) |
