@@ -1,5 +1,4 @@
-🌐 English | [한국어](Home-ko)
-
+🌐 English | [한국어](Home%E2%80%90ko)
 # 🎵 Public Monorepo - Deep Links
 
 Quick navigation to source code and live sites.
