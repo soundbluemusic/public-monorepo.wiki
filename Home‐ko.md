@@ -63,3 +63,12 @@
 |------|---------|
 | [data/](https://github.com/soundbluemusic/public-monorepo/tree/main/data) | 데이터 파일 |
 | [tests/](https://github.com/soundbluemusic/public-monorepo/tree/main/tests) | E2E 테스트 |
+
+---
+
+## 🌐 기타 프로젝트
+
+| 프로젝트 | 설명 | 라이브 사이트 |
+|---------|-------------|-----------|
+| **Tools** | 개발자 도구 | [tools.soundbluemusic.com](https://tools.soundbluemusic.com) |
+| **Dialogue** | 대화 앱 | [dialogue.soundbluemusic.com](https://dialogue.soundbluemusic.com) |
